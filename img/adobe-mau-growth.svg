@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" role="img" aria-label="Monthly active users grew from 250 thousand to over 1 million, more than 4x">
+  <rect width="800" height="360" rx="14" fill="#f4f6fb"/>
+  <text x="40" y="48" font-family="system-ui,Arial,sans-serif" font-size="20" font-weight="700" fill="#17181c">Monthly active users (MAU)</text>
+  <text x="40" y="72" font-family="system-ui,Arial,sans-serif" font-size="14" fill="#5d6068">Bars drawn to scale</text>
+  <line x1="40" y1="310" x2="760" y2="310" stroke="#c9ccd4" stroke-width="2"/>
+  <rect x="140" y="255" width="180" height="55" rx="8" fill="#9db8ff"/>
+  <text x="230" y="243" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="26" font-weight="700" fill="#17181c">250K</text>
+  <text x="230" y="334" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="15" fill="#5d6068">Before</text>
+  <rect x="480" y="90" width="180" height="220" rx="8" fill="#0b5fff"/>
+  <text x="570" y="78" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="26" font-weight="700" fill="#17181c">1M+</text>
+  <text x="570" y="334" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="15" fill="#5d6068">After</text>
+  <path d="M330 230 C 380 230, 420 170, 470 140" fill="none" stroke="#17181c" stroke-width="3" stroke-linecap="round"/>
+  <path d="M458 128 L474 138 L460 152" fill="none" stroke="#17181c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="205" text-anchor="middle" font-family="system-ui,Arial,sans-serif" font-size="30" font-weight="800" fill="#0b5fff">4x+</text>
+</svg>
