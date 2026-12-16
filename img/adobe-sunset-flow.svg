@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" role="img" aria-label="Flow: sunset product, deep-linked messaging, access to the new experience, MAU growth">
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17181c"/></marker>
+  </defs>
+  <rect width="800" height="220" rx="14" fill="#f4f6fb"/>
+  <g font-family="system-ui,Arial,sans-serif" text-anchor="middle">
+    <rect x="24" y="64" width="160" height="92" rx="12" fill="#fff" stroke="#c9ccd4" stroke-width="2"/>
+    <text x="104" y="102" font-size="16" font-weight="700" fill="#17181c">Sunsetted</text>
+    <text x="104" y="124" font-size="16" font-weight="700" fill="#17181c">product</text>
+    <rect x="224" y="64" width="160" height="92" rx="12" fill="#fff" stroke="#c9ccd4" stroke-width="2"/>
+    <text x="304" y="102" font-size="16" font-weight="700" fill="#17181c">Deep-linked</text>
+    <text x="304" y="124" font-size="16" font-weight="700" fill="#17181c">messaging</text>
+    <rect x="424" y="64" width="160" height="92" rx="12" fill="#fff" stroke="#c9ccd4" stroke-width="2"/>
+    <text x="504" y="102" font-size="16" font-weight="700" fill="#17181c">Users get access</text>
+    <text x="504" y="124" font-size="16" font-weight="700" fill="#17181c">to new experience</text>
+    <rect x="624" y="64" width="152" height="92" rx="12" fill="#0b5fff"/>
+    <text x="700" y="102" font-size="16" font-weight="700" fill="#fff">250K to</text>
+    <text x="700" y="126" font-size="22" font-weight="800" fill="#fff">1M+ MAU</text>
+  </g>
+  <g stroke="#17181c" stroke-width="3" marker-end="url(#a)">
+    <line x1="188" y1="110" x2="218" y2="110"/>
+    <line x1="388" y1="110" x2="418" y2="110"/>
+    <line x1="588" y1="110" x2="618" y2="110"/>
+  </g>
+</svg>
