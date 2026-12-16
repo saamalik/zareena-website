@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Drawing features shipped in Adobe Express">
+  <rect width="800" height="300" rx="14" fill="#f4f6fb"/>
+  <g font-family="system-ui,Arial,sans-serif" text-anchor="middle" font-size="16" font-weight="700" fill="#17181c">
+    <text x="400" y="44" font-size="18">Drawing features shipped in Express</text>
+    <rect x="40" y="70" width="220" height="64" rx="12" fill="#fff" stroke="#c9ccd4" stroke-width="2"/><text x="150" y="108">Snap to shape</text>
+    <rect x="290" y="70" width="220" height="64" rx="12" fill="#fff" stroke="#c9ccd4" stroke-width="2"/><text x="400" y="108">Brush stamp preview</text>
+    <rect x="540" y="70" width="220" height="64" rx="12" fill="#fff" stroke="#c9ccd4" stroke-width="2"/><text x="650" y="108">Image import</text>
+    <rect x="40" y="154" width="220" height="64" rx="12" fill="#fff" stroke="#c9ccd4" stroke-width="2"/><text x="150" y="192">Learn panel</text>
+    <rect x="290" y="154" width="220" height="64" rx="12" fill="#fff" stroke="#c9ccd4" stroke-width="2"/><text x="400" y="192">Eraser brushes</text>
+    <rect x="540" y="154" width="220" height="64" rx="12" fill="#0b5fff"/><text x="650" y="192" fill="#fff">Content credentials</text>
+    <path d="M60 260 q40 -26 80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0 t80 0" fill="none" stroke="#0b5fff" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="A 3D cube being added onto a flat 2D design canvas">
+  <rect width="800" height="300" rx="14" fill="#f4f6fb"/>
+  <g font-family="system-ui,Arial,sans-serif" text-anchor="middle">
+    <rect x="60" y="50" width="300" height="200" rx="12" fill="#fff" stroke="#c9ccd4" stroke-width="2"/>
+    <rect x="90" y="80" width="110" height="18" rx="4" fill="#d8dbe3"/>
+    <rect x="90" y="110" width="180" height="12" rx="4" fill="#e6e8ee"/>
+    <rect x="90" y="130" width="150" height="12" rx="4" fill="#e6e8ee"/>
+    <rect x="90" y="190" width="90" height="40" rx="8" fill="#9db8ff"/>
+    <text x="210" y="272" font-size="15" fill="#5d6068">2D design canvas</text>
+    <path d="M385 150 L455 150" stroke="#17181c" stroke-width="3" stroke-linecap="round"/>
+    <path d="M443 138 L457 150 L443 162" fill="none" stroke="#17181c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="420" y="132" font-size="16" font-weight="700" fill="#0b5fff">+ 3D</text>
+    <polygon points="600,70 680,110 600,150 520,110" fill="#9db8ff"/>
+    <polygon points="520,110 600,150 600,240 520,200" fill="#0b5fff"/>
+    <polygon points="600,150 680,110 680,200 600,240" fill="#3b82ff"/>
+    <text x="600" y="272" font-size="15" fill="#5d6068">3D model</text>
+  </g>
+</svg>

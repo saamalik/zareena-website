@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 260" role="img" aria-label="Content provenance trail from creation to edits to publishing with a verified badge">
+  <defs><marker id="c" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17181c"/></marker></defs>
+  <rect width="800" height="260" rx="14" fill="#f4f6fb"/>
+  <g font-family="system-ui,Arial,sans-serif" text-anchor="middle">
+    <rect x="30" y="80" width="170" height="90" rx="12" fill="#fff" stroke="#c9ccd4" stroke-width="2"/>
+    <text x="115" y="118" font-size="14" fill="#5d6068">Step 1</text>
+    <text x="115" y="146" font-size="18" font-weight="700" fill="#17181c">Created</text>
+    <rect x="260" y="80" width="170" height="90" rx="12" fill="#fff" stroke="#c9ccd4" stroke-width="2"/>
+    <text x="345" y="118" font-size="14" fill="#5d6068">Step 2</text>
+    <text x="345" y="146" font-size="18" font-weight="700" fill="#17181c">Edited</text>
+    <rect x="490" y="80" width="170" height="90" rx="12" fill="#fff" stroke="#c9ccd4" stroke-width="2"/>
+    <text x="575" y="118" font-size="14" fill="#5d6068">Step 3</text>
+    <text x="575" y="146" font-size="18" font-weight="700" fill="#17181c">Published</text>
+    <path d="M730 70 L765 82 V122 C765 148 750 166 730 176 C710 166 695 148 695 122 V82 Z" fill="#0b5fff"/>
+    <path d="M714 124 L726 136 L748 110" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="730" y="208" font-size="14" font-weight="700" fill="#0b5fff">Verified origin</text>
+    <text x="400" y="240" font-size="14" fill="#5d6068">Provenance recorded at every step</text>
+  </g>
+  <g stroke="#17181c" stroke-width="3" marker-end="url(#c)">
+    <line x1="204" y1="125" x2="254" y2="125"/>
+    <line x1="434" y1="125" x2="484" y2="125"/>
+    <line x1="664" y1="125" x2="690" y2="125"/>
+  </g>
+</svg>

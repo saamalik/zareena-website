@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="An idea typed as a prompt becomes a generated coloring page">
+  <defs><marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17181c"/></marker></defs>
+  <rect width="800" height="300" rx="14" fill="#f4f6fb"/>
+  <g font-family="system-ui,Arial,sans-serif" text-anchor="middle">
+    <rect x="30" y="100" width="210" height="100" rx="12" fill="#fff" stroke="#c9ccd4" stroke-width="2"/>
+    <text x="135" y="140" font-size="14" fill="#5d6068">Your idea</text>
+    <text x="135" y="170" font-size="17" font-weight="700" fill="#17181c">"A happy dinosaur"</text>
+    <rect x="320" y="110" width="130" height="80" rx="40" fill="#0b5fff"/>
+    <text x="385" y="158" font-size="20" font-weight="800" fill="#fff">GenAI</text>
+    <rect x="530" y="40" width="240" height="220" rx="12" fill="#fff" stroke="#c9ccd4" stroke-width="2"/>
+    <g fill="none" stroke="#17181c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <ellipse cx="650" cy="170" rx="62" ry="38"/>
+      <circle cx="715" cy="132" r="22"/>
+      <path d="M600 150 l-15 -22 l18 8 l8 -20 l12 18"/>
+      <path d="M625 205 v28 M670 205 v28"/>
+      <path d="M590 175 q-30 5 -42 30"/>
+    </g>
+    <circle cx="722" cy="128" r="3" fill="#17181c"/>
+    <text x="650" y="250" font-size="14" fill="#5d6068">Coloring page</text>
+  </g>
+  <g stroke="#17181c" stroke-width="3" marker-end="url(#g)">
+    <line x1="246" y1="150" x2="312" y2="150"/>
+    <line x1="456" y1="150" x2="522" y2="150"/>
+  </g>
+</svg>

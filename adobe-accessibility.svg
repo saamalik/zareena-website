@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" role="img" aria-label="More than 100 accessibility issues found by audits, resolved">
+  <defs><marker id="x" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17181c"/></marker></defs>
+  <rect width="800" height="240" rx="14" fill="#f4f6fb"/>
+  <g font-family="system-ui,Arial,sans-serif" text-anchor="middle">
+    <rect x="50" y="50" width="250" height="140" rx="14" fill="#fff" stroke="#c9ccd4" stroke-width="2"/>
+    <text x="175" y="112" font-size="48" font-weight="800" fill="#17181c">100+</text>
+    <text x="175" y="146" font-size="15" fill="#5d6068">issues found by audits</text>
+    <rect x="500" y="50" width="250" height="140" rx="14" fill="#0b5fff"/>
+    <circle cx="625" cy="104" r="30" fill="none" stroke="#fff" stroke-width="5"/>
+    <path d="M610 104 L621 115 L641 92" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="625" y="168" font-size="18" font-weight="700" fill="#fff">All resolved</text>
+    <text x="400" y="116" font-size="14" fill="#5d6068">Accessibility Champion</text>
+  </g>
+  <line x1="305" y1="125" x2="494" y2="125" stroke="#17181c" stroke-width="3" marker-end="url(#x)"/>
+</svg>

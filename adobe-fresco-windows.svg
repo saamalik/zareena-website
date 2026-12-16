@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" role="img" aria-label="Fresco on Windows moving from UWP to WinUI and launching on ARM">
+  <defs><marker id="w" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#17181c"/></marker></defs>
+  <rect width="800" height="220" rx="14" fill="#f4f6fb"/>
+  <g font-family="system-ui,Arial,sans-serif" text-anchor="middle">
+    <rect x="30" y="64" width="190" height="92" rx="12" fill="#fff" stroke="#c9ccd4" stroke-width="2"/>
+    <text x="125" y="98" font-size="14" fill="#5d6068">Before</text>
+    <text x="125" y="130" font-size="22" font-weight="800" fill="#17181c">UWP</text>
+    <rect x="305" y="64" width="190" height="92" rx="12" fill="#0b5fff"/>
+    <text x="400" y="98" font-size="14" fill="#dbe6ff">Transition</text>
+    <text x="400" y="130" font-size="22" font-weight="800" fill="#fff">WinUI</text>
+    <rect x="580" y="64" width="190" height="92" rx="12" fill="#fff" stroke="#c9ccd4" stroke-width="2"/>
+    <text x="675" y="98" font-size="14" fill="#5d6068">Launch</text>
+    <text x="675" y="130" font-size="22" font-weight="800" fill="#17181c">Windows ARM</text>
+    <text x="400" y="196" font-size="14" fill="#5d6068">Fresco on the Windows Store</text>
+  </g>
+  <g stroke="#17181c" stroke-width="3" marker-end="url(#w)">
+    <line x1="226" y1="110" x2="298" y2="110"/>
+    <line x1="501" y1="110" x2="573" y2="110"/>
+  </g>
+</svg>
